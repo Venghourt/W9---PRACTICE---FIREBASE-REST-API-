@@ -34,7 +34,7 @@ class LibraryContent extends StatelessWidget {
             isPlaying: mv.isSongPlaying(songs[index]),
             onTap: () {
               mv.start(songs[index]);
-            },
+            }, 
           ),
         );
     }
